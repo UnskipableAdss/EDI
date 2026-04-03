@@ -1,0 +1,24 @@
+# Academic Credit Blockchain System
+
+A permissioned blockchain system for managing academic credits between universities.
+
+## 🚀 Features
+- Issue academic credits on blockchain
+- Student credit history tracking
+- Credit transfer between universities
+- Immutable academic records
+- REST API backend
+- Modern React frontend
+
+## 🏗️ Architecture
+- AWS CDK for infrastructure
+- AWS Lambda + API Gateway
+- Hyperledger Fabric blockchain
+- React + Material-UI frontend
+- DynamoDB for caching
+
+## 🛠️ Setup
+1. Open in GitHub Codespaces
+2. Configure AWS credentials
+3. Run `npm install`
+4. Start development servers
